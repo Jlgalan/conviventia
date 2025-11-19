@@ -1,0 +1,9 @@
+conviventia_analisis/
+├── app.py
+├── requirements.txt
+├── README.md
+├── data/
+│   └── sample_contabilidad.xlsx
+└── assets/
+    ├── Logo_Conviventia.png
+    └── .gitkeep
